@@ -1,0 +1,19 @@
+width: 3.5
+height: 2
+units: inches
+medium: plastic credit card
+dpi: 300
+orientation: landscape
+backgroundColor: 'white'
+objects:
+  -
+    type: text
+    text: J. Random hacker
+    font: Arial
+    font_weight: bold
+    textBaseline: alphabetic
+    textAlign: center
+    x: 1.75
+    y: 1.5
+    font_size: 0.25
+    color: black

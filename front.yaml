@@ -1,0 +1,48 @@
+width: 3.5
+height: 2
+units: inches
+medium: plastic credit card
+dpi: 300
+orientation: landscape
+backgroundColor: 'white'
+objects:
+  -
+    type: text
+    text: J. Random hacker
+    font: Arial
+    font_weight: bold
+    textBaseline: alphabetic
+    textAlign: center
+    x: 1.75
+    y: 1.5
+    font_size: 0.25
+    color: black
+  -
+    type: text
+    text: full stack trash magic
+    font: Arial
+    font_weight: bold
+    textBaseline: alphabetic
+    textAlign: center
+    x: 1.75
+    y: 1.7
+    font_size: 0.15
+    color: black
+  -
+    type: image
+    url: https://upload.wikimedia.org/wikipedia/commons/e/ed/Bell_System_hires_1969_logo_blue.svg
+    x: 1.3
+    y: 0.25
+    w: 0.75
+  -
+    type: qrcode
+    url: mailto:random@hacker.lol
+    x: 0.13
+    y: 0.13
+    w: 1
+  -
+    type: qrcode
+    url: sms:+13035555555
+    x: 2.2
+    y: 0.13
+    w: 1    
